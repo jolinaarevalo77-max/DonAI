@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to {{ bot_name }}</title>
+    {% load static %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'chatbot/styles.css' %}">
+</head>
+<body class="intro-page">
+    <div class="intro-background">
+        <div class="intro-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </div>
+
+    <div class="intro-container">
+        <header class="intro-header">
+            <div class="intro-logo">
+                <div class="logo-circle">
+                    <svg viewBox="0 0 100 100" class="logo-svg">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="M 30 50 L 45 65 L 70 35" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h1 class="logo-title">{{ bot_name }}</h1>
+            </div>
+        </header>
+
+        <main class="intro-content">
+            <div class="intro-hero">
+                <h2 class="hero-title">
+                    <span class="title-line">Intelligent Conversations</span>
+                    <span class="title-line">Powered by AI</span>
+                </h2>
+                <p class="hero-description">
+                    Experience the future of AI-powered chat. Get instant, intelligent responses 
+                    to your questions with our advanced conversational AI assistant.
+                </p>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <span>Lightning Fast</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🧠</div>
+                        <span>Smart & Contextual</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔒</div>
+                        <span>Secure & Private</span>
+                    </div>
+                </div>
+                <a href="{% url 'chat_page' %}" class="cta-button">
+                    <span>Start Chatting</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="intro-preview">
+                <div class="preview-card">
+                    <div class="preview-header">
+                        <div class="preview-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="preview-messages">
+                        <div class="preview-msg preview-msg-bot">
+                            <div class="preview-avatar">AI</div>
+                            <div class="preview-bubble">Hello! How can I assist you today?</div>
+                        </div>
+                        <div class="preview-msg preview-msg-user">
+                            <div class="preview-bubble">Tell me about AI technology</div>
+                            <div class="preview-avatar">You</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="intro-footer">
+            <p>Powered by Google Gemini AI</p>
+        </footer>
+    </div>
+</body>
+</html>
+
